@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Chivo:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Play:wght@400;700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Varela+Round&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+    font-family: 'Cormorant Garamond', sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.nav-bar{
+    width: 100%;
+    height: auto;
+    padding: 2rem 4rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, hsla(0, 0%, 0%, 0.7), hsla(0, 0%, 0%, 0.6), transparent);
+    position: fixed;
+    top: 0;
+    z-index: 3;
+    transition: all 0.4s ease-in-out;
+}
+
+.nav-bar-scrolled{
+    padding: 1rem 4rem;
+    background: #333;
+}
+.nav-logo-box{
+    color: papayawhip;
+}
+.nav-bar ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin: 0;
+}
+.nav-bar ul li{
+    font-size: 1.2rem;
+    
+}
+.nav-bar ul li a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: papayawhip;
+    font-family: inherit;
+}
+
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-color: red;
+    position: relative;
+    top: 0;
+    overflow: hidden;
+    z-index: 1;
+    transition: all 1s ease-in-out;
+}
+.hero-images{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: all 1s ease-in-out;
+    transform: scale(1.08);
+}
+.visible{
+    opacity: 1;
+    animation: zoomAnimation 5s ease-in-out forwards;
+}
+@keyframes zoomAnimation {
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.08);
+    }
+}
+
+.hero-mask{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: hsla(0, 0%, 0%, 0.4);
+}
+
+
+.mission{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: papayawhip;
+    padding: 4rem 2rem;
+    z-index: 0;
+    color: black;
+    font-size: 2rem;
+    font-family: inherit;
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+
+
+.featured-projects{
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    background-color: #000;
+    padding: 2rem 0;
+}
+.featured-projects-header{
+    width: 100%;
+    height: auto;
+    padding: 0 0 1rem 0;
+}
+.featured-projects-header h2{
+    font-family: inherit;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: papayawhip;
+}
+.featured-projects-container{
+    width: 100%;
+    height: auto;
+}
+.featured-projects-cards{
+   /*  width: 100%; */
+    height: auto;
+    padding: 5px;
+}
+.featured-projects-card{
+    width: 100%;
+    aspect-ratio: 5 / 6 ;
+    border: 2px solid #fff;
+}
+
+
+.footer{
+    width: 100%;
+    height: auto;
+    background-color: #333;
+    position: relative;
+    z-index: 3;
+    padding: 100px 0;
+}
+.footer-container{
+    padding-bottom: 40px;
+    border-bottom: 1px solid papayawhip;
+}
+
+.footer-about{
+    height: auto;
+    padding: 5px;
+}
+.footer-links{
+    height: auto;
+    padding: 5px;
+}
+.footer-location{
+    height: auto;
+    padding: 5px;
+}
+.sample-card{
+    width: 100%;
+    height: 500px;
+    border: 1px solid papayawhip;
+}
+.footer-about-card{
+    padding: 1rem 0 0 2rem;
+}
+.footer-logo{
+    width: 120px;
+    height: 120px;
+    background-color: papayawhip;
+    margin-bottom: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-links-card{
+    display: flex;
+    flex-direction: column;
+}
+.footer-about-card h2{
+    color: papayawhip;
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: -0.5rem;
+}
+
+.footer-about-card p{
+    font-size: 1.5rem;
+    color: papayawhip;
+    letter-spacing: -0.05em;
+}
+.footer-links-card{
+    padding: 1rem 0 0 2rem;
+}
+.footer-links h4{
+    font-size: 2rem;
+    color: papayawhip;
+    font-family: inherit;
+    letter-spacing: -0.05em;
+}
+.footer-links ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+.footer-links ul li{
+    margin-top: 10px;
+}
+.footer-links ul li a{
+    text-decoration: none;
+    color: papayawhip;
+    font-size: 1.2rem;
+}
+.footer-location-sclmdia-card{
+    display: flex;
+    flex-direction: column;
+}
+.footer-location-card{
+    width: 100%;
+    padding: 1rem 2rem;
+}
+.footer-location-card h4{
+    color: papayawhip;
+    font-size: 2rem;
+    font-family: inherit;
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+}
+.footer-location-card p{
+    color: papayawhip;
+    font-size: 1.2rem;
+    letter-spacing: -0.04em;
+    font-family: inherit;
+}
+.footer-sclmdia{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    padding: 1rem 2rem;
+    gap: 1rem;
+}
+.footer-sclmdia a{
+    width: 50px;
+    height: 50px;
+    display: block;
+    background-color: transparent;
+    border: 1px solid papayawhip;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    text-decoration: none;
+    color: papayawhip;
+}
+.footer-sclmdia a:hover{
+    cursor: pointer;
+}
+
+.footer-copyright{
+    width: 100%;
+    height: auto;
+    padding: 10px 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-copyright p{
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: papayawhip;
+}
